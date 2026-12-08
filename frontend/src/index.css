@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #1f2933;
+}
+
+a {
+  color: #1d6fa5;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1 {
+  margin: 0 0 16px 0;
+  font-size: 28px;
+}
+
+h2 {
+  margin-top: 32px;
+  font-size: 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 48px 16px;
+}
+
+.subtitle {
+  margin-top: -8px;
+  color: #616e7c;
+}
