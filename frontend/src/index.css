@@ -151,6 +151,38 @@ h2 {
   color: #c8392b;
 }
 
+.form-box {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.form-box h2 {
+  margin-top: 0;
+}
+
+.form-note {
+  margin-bottom: 0;
+  font-size: 14px;
+}
+
+.error {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #fde8e6;
+  color: #a52d21;
+}
+
+.success {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #e3f6e8;
+  color: #1e7a3c;
+}
+
 /* modal */
 
 .modal-overlay {
