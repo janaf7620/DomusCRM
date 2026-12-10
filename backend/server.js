@@ -5,6 +5,8 @@ const { sequelize } = require('./models');
 const authRoutes = require('./routes/authRoutes');
 const nekretninaRoutes = require('./routes/nekretninaRoutes');
 const tipNekretnineRoutes = require('./routes/tipNekretnineRoutes');
+const razgledanjeRoutes = require('./routes/razgledanjeRoutes');
+const ugovorRoutes = require('./routes/ugovorRoutes');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -15,6 +17,8 @@ app.use(express.json());
 app.use('/api', authRoutes);
 app.use('/api/nekretnine', nekretninaRoutes);
 app.use('/api/tipovi-nekretnina', tipNekretnineRoutes);
+app.use('/api/razgledanja', razgledanjeRoutes);
+app.use('/api/ugovori', ugovorRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ poruka: 'Ruta ne postoji' });
